@@ -5,6 +5,6 @@
 ## Development
 
 * [Requirements](requirements.md)
-* [Installation](installation.md)
+* [Installation](installation)
 * [Bundling](bundle_executable.md)
 * [Code structure](code_structure.md)
