@@ -4,7 +4,7 @@
 
 ## Development
 
-* [Requirements](requirements.md)
+* [Requirements](requirements)
 * [Installation](installation)
-* [Bundling](bundle_executable.md)
-* [Code structure](code_structure.md)
+* [Bundling](bundle_executable)
+* [Code structure](code_structure)
