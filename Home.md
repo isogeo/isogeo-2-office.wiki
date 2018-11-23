@@ -1,10 +1,5 @@
 # Isogeo to office - Wiki
 
-[**Guide d'utilisation ici - User documentation here**](https://www.gitbook.com/book/isogeo/app-isogeo2office/details).
+Documentation à destination des développeurs pour la prise en main, le développement et la maintenance du projet.
 
-## Development
-
-* [Requirements](requirements)
-* [Installation](installation)
-* [Bundling](bundle_executable)
-* [Code structure](code_structure)
+[**Guide d'utilisation ici - User documentation here**](http://help.isogeo.com/isogeo2office/).
