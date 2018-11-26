@@ -1,4 +1,0 @@
-Code structure
-==============
-
-TO DO
