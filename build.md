@@ -1,4 +1,10 @@
-# Build et déploiement
+# Build, packaging et déploiement
+
+## Configurer le packaging
+
+Edit [bundle_isogeo2office.spec](https://github.com/isogeo/isogeo-2-office/blob/master/bundle_isogeo2office.spec).
+
+----
 
 ## Build
 
@@ -27,6 +33,11 @@ Pour changer le numéro de version :
 * le fichier de référence de l'exécutable final : [bundle_version.txt](https://github.com/isogeo/isogeo-2-office/blob/master/bundle_version.txt)
 * la version affichée dans l'interface graphique et qui sert pour la vérification au lancement : [IsogeoToOffice.py](https://github.com/isogeo/isogeo-2-office/blob/master/IsogeoToOffice.py#L80-L81)
 
-### Edit bundle includes and properties
+Le commit correspondant à la version est étiqueté avec le même numéro que celui indiqué dans les 2 fichiers ci-dessus.
 
-Edit [bundle_isogeo2office.spec](https://github.com/isogeo/isogeo-2-office/blob/master/bundle_isogeo2office.spec).
+----
+
+## Déploiement
+
+Une version déployée correspond à un commit étiqueté (_tag_) qui est transformé en _Release_. L'application est automatiquement packagée et déployée sur un stockage Azure.
+
