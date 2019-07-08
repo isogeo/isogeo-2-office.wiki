@@ -7,7 +7,7 @@
 L'application est testée et compilée sur :
 
 * [AppVeyor](https://ci.appveyor.com/project/GutsJM/isogeo-2-office/settings)
-* [Azure DevOps Pipelines](https://dev.azure.com/isogeo/Isogeo to Office)
+* [Azure DevOps Pipelines](https://dev.azure.com/isogeo/Isogeo%20to%20Office/)
 
 Les configurations résident dans [les fichiers de configuration correspondants (*.yaml)](https://github.com/search?l=&q=language%3AYAML+repo%3Aisogeo%2Fisogeo-2-office&type=Code).
 
