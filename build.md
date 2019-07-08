@@ -2,7 +2,12 @@
 
 ## Configurer le packaging
 
-Edit [bundle_isogeo2office.spec](https://github.com/isogeo/isogeo-2-office/blob/master/bundle_isogeo2office.spec).
+Le packaging de l'application en exécutable autonome est réalisé à l'aide de PyInstaller. La configuration du packaging réside dans le fichier [bundle_isogeo2office.spec](https://github.com/isogeo/isogeo-2-office/blob/master/bundle_isogeo2office.spec).
+
+Ressources :
+
+* les [fichiers specs de PyInstaller](https://pythonhosted.org/PyInstaller/spec-files.html)
+* [comprendre PyInstaller](https://pythonhosted.org/PyInstaller/operating-mode.html)
 
 ----
 
@@ -19,10 +24,14 @@ Les configurations résident dans [les fichiers de configuration correspondants 
 
 ## Localement
 
-To generate it:
+Pour générer l'exécutable en environnement de développement :
 
-1. Open a prompt command and enter into the virtual environment ;
-2. Run: `pyinstaller bundle_isogeo2office.spec`
+```python
+# dans l'environnement virtuel avec toutes les dépendances de développement
+pyinstaller bundle_isogeo2office.spec
+```
+
+Il est aussi possible d'exécuter [le script Powershell _tool_build.ps1_](https://github.com/search?l=&q=repo%3Aisogeo%2Fisogeo-2-office+language%3APowerShell&type=Code) (ou la tâche correspondante dans Visual Studio Code).
 
 The one-folder executable is located in *dist* folder.
 
