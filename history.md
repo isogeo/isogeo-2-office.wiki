@@ -18,3 +18,5 @@ Elle a  différents objectifs et contraintes :
 * exporter chaque fiche d’un partage dans un fichier Word (.docx) basé sur un modèle (template), le plus personnalisable possible ;
 * exporter les métadonnées au format XML ISO19139 (échanges interopérables, sauvegarde...)
 * générer des métriques sur le projet de catalogage
+
+Le développement de l'application doit, dans la mesure du possible, réutiliser des composants ou code existants, notamment le SDK Python (pour la connexion à l'API) et le plugin QGIS (pour l'interface graphique avec PyQt).
