@@ -4,7 +4,7 @@
 
 ### Prérequis
 
-* Windows 10+
+* Windows 10+ (principalement pour le packaging en exécutable)
 * clés d'API Isogeo (application de groupe) avec des métadonnées partagées
 * Python 3.6+
 
