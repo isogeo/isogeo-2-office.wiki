@@ -89,6 +89,20 @@ Contient les différents sous-modules utilisés dans le projet :
 * les modules Python
 * les modules de l'interface graphique
 
+#### Editer l'interface
+
+Ouvrir le fichier d'interface (*.ui) dans Qt Designer. Si la configuration du projet dans VSC est correcte, un clic-droit suffit :
+
+![Editer les interfaces dans Qt Designer](_img_vsc_pyqt_designer.png)
+
+Ou en ligne de commande :
+
+```powershell
+designer .\modules\ui\credits\ui_credits.ui
+```
+
+----
+
 ### Dossier `resources`
 
 Contient les éléments graphiques utilisés dans l'interface graphique. Dans ce projet, on peut associer _resource_ = image.
