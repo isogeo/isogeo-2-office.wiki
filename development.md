@@ -42,6 +42,8 @@ python -m pipenv shell
 python -OO .\IsogeoToOffice.py
 ```
 
+> Si les commandes PyQt ne fonctionnent pas, [ajuster les réglages du projet](https://github.com/isogeo/isogeo-2-office/blob/master/.vscode/settings.json#L20-L25).
+
 ----
 
 ## Structure du code
