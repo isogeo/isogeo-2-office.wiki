@@ -23,10 +23,7 @@ python -m pip install --upgrade setuptools wheel
 # install requirements
 python -m pip install -U -r .\requirements.txt
 python -m pip install -U -r .\requirements_dev.txt
-# compile ui
-.\tool_ui_compile.ps1
-# check main program is working
-python -OO .\IsogeoToOffice.py
+
 ```
 
 Avec pipenv :
@@ -38,8 +35,13 @@ python -m pip install --upgrade pip pipenv
 python -m pipenv install --dev
 # enter it
 python -m pipenv shell
-# compile ui
-.\tool_ui_compile.ps1
+```
+
+### Interfaces Qt
+
+Lancer la tâche VSC `Build and Package`.
+
+```powershell
 # check main program is working
 python -OO .\IsogeoToOffice.py
 ```
