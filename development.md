@@ -62,6 +62,11 @@ Les textes sont **en anglais (US) par défaut** et à traduire en français a mi
 pylupdate5 -noobsolete -verbose .\isogeo2office.pro
 ```
 
+Si la configuration du projet dans VSC est correcte, un clic-droit suffit :
+
+![Générer les traductions](_img_vsc_pyqt_pylupdate.png)
+
+
 #### Traduire
 
 Ouvrir le fichier de traduction (*.ts) dans Qt Linguist (ou simplement dans un éditeur de texte). Si la configuration du projet dans VSC est correcte, un clic-droit suffit :
@@ -119,6 +124,10 @@ Les images sont compilées dans un fichier Python unique à l'aide de [rcc](http
 ```powershell
 pyrcc5 ".\resources.qrc" -o ".\resources_rc.py"
 ```
+
+Si la configuration du projet dans VSC est correcte, un clic-droit suffit :
+
+![Compiler les ressources (images)](_img_vsc_pyqt_rcc.png)
 
 ----
 
