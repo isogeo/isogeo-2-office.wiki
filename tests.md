@@ -1,28 +1,13 @@
 # Tests unitaires
 
-## Environnement
+Les tests requièrent la création de `fixtures` :
 
-Des tests permettent de rapidement identifier l'environnement d'installation (version de FME installée, licence...).
+```powershell
+python .\tests\fixturing.py
+```
 
-## Workbenchs FME
+Ils sont ensuite lancés via [pytest](https://docs.pytest.org/en/latest/) dont la configuration réside dans [le fichier `setup.cfg`du dépôt](https://github.com/isogeo/isogeo-2-office/blob/master/setup.cfg#L4-L10) :
 
-Les workspaces sont testés de 2 façons :
-
-- sur leur structure (paramètres...)
-- sur le résultat du traitement de données de test
-
-### Structure des FMW
-
-Les paramètres des FMW sont testés afin de garantir la cohérence entre les différents workspaces et l'évolutivité du produit.
-
-### Données de test
-
-Les tests reposent sur l'exécution d'un workspace et de la comparaison entre le résultat obtenu et un résultat témoin (`witness`) préalablement généré avec FME.
-
-#### Données intégrées au dépôt
-
-Certains jeux de données sont intégrés directement dans le projet (dans le dossier `tests\fixtures`) afin de pouvoir le tester partout où un FME est installé.
-
-#### Données sur le réseau local Isogeo
-
-Si les tests sont exécutés sur le réseau local d'Isogeo, les données situées dans `\\torcy\Data\SIG\SIG_DATA_SERVICE\TEST`sont également testées.
+```powershell
+python -m pytest --doctest-modules --junitxml=junit/test-results.xml --cov=com --cov-report=xml --cov-report=html --cov-append tests
+```
