@@ -52,7 +52,23 @@ python -OO .\IsogeoToOffice.py
 
 Contient les fichiers d'internationalisation de l'application. Ils sont générés à partir du code source et éditables via Qt Linguist.
 
+#### Générer les fichiers à traduire
 
+```powershell
+pylupdate5 -noobsolete -verbose .\isogeo2office.pro
+```
+
+#### Traduire
+
+![Editer les traductions dans Qt Linguist](_img_vsc_pyqt_linguist.png)
+
+#### Compiler
+
+```powershell
+lrelease .\i18n\IsogeoToOffice_fr.ts
+```
+
+----
 
 ### Dossier `modules`
 
