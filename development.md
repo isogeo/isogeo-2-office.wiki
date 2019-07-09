@@ -10,7 +10,7 @@
 
 ### Setup
 
-```python
+```powershell
 # create virtual env
 py -3 -m venv .venv_tests
 # enter into
@@ -21,6 +21,8 @@ python -m pip install --upgrade setuptools wheel
 # install requirements
 python -m pip install -U -r .\requirements.txt
 python -m pip install -U -r .\requirements_dev.txt
+```
+
 ----
 
 ## Structure du code
