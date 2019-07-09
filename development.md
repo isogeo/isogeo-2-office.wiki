@@ -8,6 +8,8 @@
 * clés d'API Isogeo (application de groupe) avec des métadonnées partagées
 * Python 3.6+
 
+L'usage de Visual Studio Code facilite la vie : tâches, extensions recommandées, paramètres, etc.
+
 ### Installation
 
 ```powershell
@@ -50,8 +52,9 @@ python -OO .\IsogeoToOffice.py
 
 ### Dossier `i18n`
 
-Contient les fichiers d'internationalisation de l'application. Ils sont générés à partir du code source et éditables via Qt Linguist.
-Les textes sont en anglais (US) par défaut.
+Contient les fichiers d'internationalisation de l'application. Ils sont générés à partir du code source (*.py et *.ui), selon le fichier de définition [isogeo2office.pro](https://github.com/isogeo/isogeo-2-office/blob/master/isogeo2office.pro).
+
+Les textes sont **en anglais (US) par défaut** et à traduire en français a minima.
 
 #### Générer les fichiers à traduire
 
@@ -61,11 +64,17 @@ pylupdate5 -noobsolete -verbose .\isogeo2office.pro
 
 #### Traduire
 
-Ouvrir le fichier de traduction (*.ts) dans Qt Linguist. Si la configuration du projet dans VSC est correcte, un clic-droit suffit :
+Ouvrir le fichier de traduction (*.ts) dans Qt Linguist (ou simplement dans un éditeur de texte). Si la configuration du projet dans VSC est correcte, un clic-droit suffit :
 
 ![Editer les traductions dans Qt Linguist](_img_vsc_pyqt_linguist.png)
 
-#### Compiler
+Ou en ligne de commande :
+
+```powershell
+linguist .\i18n\IsogeoToOffice_fr.ts
+```
+
+#### Compiler les traductions
 
 ```powershell
 lrelease .\i18n\IsogeoToOffice_fr.ts
@@ -82,8 +91,22 @@ Contient les différents sous-modules utilisés dans le projet :
 
 ### Dossier `resources`
 
-Contient les éléments graphiques utilisés dans l'interface graphique.
-Ils sont répertoriés dans le fichier `resources.qrc` à la racine du dépôt.
+Contient les éléments graphiques utilisés dans l'interface graphique. Dans ce projet, on peut associer _resource_ = image.
+Ils sont répertoriés dans le fichier `resources.qrc` à la racine du dépôt et doivent être compilés pour être correctement affichés.
+
+#### Gérer les images
+
+Editer le fichier [resources.qrc](https://github.com/isogeo/isogeo-2-office/blob/master/resources.qrc) soit dans Qt Designer, soit manuellement dans un éditeur de texte.
+
+#### Compiler les images
+
+Les images sont compilées dans un fichier Python unique à l'aide de [rcc](https://doc.qt.io/qt-5/rcc.html) :
+
+```powershell
+pyrcc5 ".\resources.qrc" -o ".\resources_rc.py"
+```
+
+----
 
 ### Dossier `tests`
 
@@ -101,10 +124,7 @@ Si le projet peut être développé avec n'importe quel IDE, l'utilisation de Vi
 
 #### Extensions
 
-Extensions facilitant le développement :
-
-* Python : 
-* [PyQt Integration](https://marketplace.visualstudio.com/items?itemName=zhoufeng.pyqt-integration) :
+Les extensions facilitant le développement sont listées dans [le fichier .vscode/extensions.json](https://github.com/isogeo/isogeo-2-office/blob/master/.vscode/extensions.json) et une invite graphique propose de les installer automatiquement.
 
 #### Tâches
 
