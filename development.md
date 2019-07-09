@@ -50,7 +50,9 @@ python -OO .\IsogeoToOffice.py
 
 ### Dossier `i18n`
 
-Contient les fichiers d'internationalisation de l'application. Ils sont générés à partir du code source et éditable via Qt Linguist.
+Contient les fichiers d'internationalisation de l'application. Ils sont générés à partir du code source et éditables via Qt Linguist.
+
+
 
 ### Dossier `modules`
 
