@@ -51,6 +51,7 @@ python -OO .\IsogeoToOffice.py
 ### Dossier `i18n`
 
 Contient les fichiers d'internationalisation de l'application. Ils sont générés à partir du code source et éditables via Qt Linguist.
+Les textes sont en anglais (US) par défaut.
 
 #### Générer les fichiers à traduire
 
@@ -59,6 +60,8 @@ pylupdate5 -noobsolete -verbose .\isogeo2office.pro
 ```
 
 #### Traduire
+
+Ouvrir le fichier de traduction (*.ts) dans Qt Linguist. Si la configuration du projet dans VSC est correcte, un clic-droit suffit :
 
 ![Editer les traductions dans Qt Linguist](_img_vsc_pyqt_linguist.png)
 
