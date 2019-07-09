@@ -1,6 +1,6 @@
 # Tests unitaires
 
-Les tests requièrent la création de `fixtures` :
+Les tests requièrent la création de [`fixtures`](https://fr.wikipedia.org/wiki/Test_fixture) :
 
 ```powershell
 python .\tests\fixturing.py
