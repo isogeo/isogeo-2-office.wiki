@@ -1,11 +1,27 @@
 # Développement
 
-## Prérequis
+## Environnement
 
+### Prérequis
 
 * Windows 10+
 * clés d'API Isogeo (application de groupe) avec des métadonnées partagées
 * Python 3.6+
+
+### Setup
+
+```python
+# create virtual env
+py -3 -m venv .venv_tests
+# enter into
+.\.venv_tests\Scripts\activate
+# upgrade install tooling
+python -m pip install --upgrade pip
+python -m pip install --upgrade setuptools wheel
+# install requirements
+python -m pip install -U -r .\requirements.txt
+python -m pip install -U -r .\requirements_dev.txt
+----
 
 ## Structure du code
 
