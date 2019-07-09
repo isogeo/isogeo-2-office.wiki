@@ -8,7 +8,7 @@
 * clés d'API Isogeo (application de groupe) avec des métadonnées partagées
 * Python 3.6+
 
-### Setup
+### Installation
 
 ```powershell
 # create virtual env
@@ -21,6 +21,21 @@ python -m pip install --upgrade setuptools wheel
 # install requirements
 python -m pip install -U -r .\requirements.txt
 python -m pip install -U -r .\requirements_dev.txt
+# check main program is working
+python -OO .\IsogeoToOffice.py
+```
+
+Avec pipenv :
+
+```powershell
+# upgrade install tooling
+python -m pip install --upgrade pip pipenv
+# create virtual env and install requirements
+python -m pipenv install --dev
+# enter it
+python -m pipenv shell
+# check main program is working
+python -OO .\IsogeoToOffice.py
 ```
 
 ----
