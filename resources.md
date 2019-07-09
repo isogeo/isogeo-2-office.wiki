@@ -2,16 +2,13 @@
 
 Ressources utiles pour maîtriser les technologies utilisées.
 
-## FME
-
-- [Base de connaissances FME (StackOverflow-like)](https://knowledge.safe.com)
-- [FME HUB](https://hub.safe.com)
-- [Veremes vStore](https://vstore.veremes.net/store/)
-
 ## Python
 
-- [Documentation de l'API Python de FME](http://docs.safe.com/fme/html/fmepython/)
-- [Tests unitaires en Python](https://docs.python.org/3.6/library/unittest.html#unittest.TestCase.assertIn)
+- [Isogeo SDK Python](https://isogeo-api-pysdk.readthedocs.io/en/latest/)
+- [Exporter en Excel](https://openpyxl.readthedocs.io/en/stable/tutorial.html)
+- [Exporter en Word](https://docxtpl.readthedocs.io/en/latest/)
 
-## NodeJS
+## Qt
 
+- [Documentation officielle Qt5](https://doc.qt.io/qt-5/qt5-intro.html)
+- [Documentation PyQt5 officielle](https://www.riverbankcomputing.com/static/Docs/PyQt5/)
