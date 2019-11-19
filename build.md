@@ -4,6 +4,8 @@
 
 Le packaging de l'application en exécutable autonome est réalisé à l'aide de PyInstaller. La configuration du packaging réside dans le fichier [bundle_isogeo2office.spec](https://github.com/isogeo/isogeo-2-office/blob/master/bundle_isogeo2office.spec).
 
+> Comme indiqué dans [sa documentation officielle](https://pyinstaller.readthedocs.io/en/stable/when-things-go-wrong.html#getting-the-latest-version), il est parfois nécessaire d'installer la version de développement PyInstaller. Par exemple : `python -m pip install -U git+https://github.com/pyinstaller/pyinstaller.git@develop#egg=PyInstaller`.
+
 Ressources :
 
 * les [fichiers specs de PyInstaller](https://pythonhosted.org/PyInstaller/spec-files.html)
